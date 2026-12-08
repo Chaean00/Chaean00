@@ -12,5 +12,5 @@
 
 
 ## Activities
-- [**Electerm**](https://github.com/electerm/electerm): SSH Exec 제한 환경에서 SFTP 기반 폴더 다운로드 기능 개선 ([PR #4942](https://github.com/electerm/electerm/pull/4942))
+- Open Source Contribution - [**Electerm**](https://github.com/electerm/electerm): SSH Exec 제한 환경에서 SFTP 기반 폴더 다운로드 기능 개선 ([PR #4942](https://github.com/electerm/electerm/pull/4942))
 
